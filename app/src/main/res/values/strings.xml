@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Local Music Player</string>
+
+    <string name="action_play">Play music</string>
+    <string name="action_pause">Pause music</string>
+    <string name="action_next">Play next music</string>
+    <string name="action_previous">Play previous music</string>
+    <string name="action_forward_10">Forward 10 seconds</string>
+    <string name="action_rewind_10">Rewind 10 seconds</string>
+    <string name="music_progress">Music playback progress</string>
+
+</resources>

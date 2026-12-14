@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="music_background">#0B1020</color>
+    <color name="music_surface">#171D30</color>
+    <color name="music_player">#252044</color>
+    <color name="music_primary">#A78BFA</color>
+    <color name="music_selected">#282344</color>
+    <color name="music_text">#FFFFFF</color>
+    <color name="music_secondary">#A7B0CB</color>
+    <color name="music_divider">#353A52</color>
+
+</resources>
