@@ -137,5 +137,5 @@ I'm **Awais Abbas**, an Android developer helping startups, businesses, and soft
 Available for freelance projects, feature integrations, bug fixes, and ongoing Android development support.
 
 - 💼 **LinkedIn:** [Awais Abbas](https://linkedin.com/in/awaisabbas7)
-- 🌐 **Portfolio:** [View my work](https://portfolio-awais-abbas.vercel.app/)
+- 🌐 **Portfolio:** [View my work](https://awaisabbas.vercel.app/)
 - 💻 **GitHub:** [malikawaisabbas7](https://github.com/malikawaisabbas7)
