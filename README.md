@@ -2,19 +2,22 @@
 
 > **A native Kotlin Android application for offline music playback, local audio discovery, and seamless background listening with AndroidX Media3.**
 
-[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Android](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
-[![Architecture](https://img.shields.io/badge/Architecture-MVVM-2563EB?style=flat-square)](https://developer.android.com/topic/architecture)
-[![UI](https://img.shields.io/badge/UI-XML-546E7A?style=flat-square)](https://developer.android.com/develop/ui/views/layout/declaring-layout)
-[![Media3](https://img.shields.io/badge/Playback-Media3-FF9800?style=flat-square)](https://developer.android.com/media/media3)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+
+[![MVVM](https://img.shields.io/badge/Architecture-MVVM-blue?style=flat-square)](https://developer.android.com/topic/architecture)
+
+[![Media3](https://img.shields.io/badge/Media3-ExoPlayer-orange?style=flat-square)](https://developer.android.com/media/media3)
 
 ---
+
 
 ## 🎥 Live App Demo
 
 <p align="center">
   <img src="docs/demo.gif"
-       alt="Local Music Player Android App Demo"
+       alt="Local Music Player App Demo"
        width="280"/>
 </p>
 
